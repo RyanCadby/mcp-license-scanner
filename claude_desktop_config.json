@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "license-scanner": {
+      "command": "python",
+      "args": ["/Users/ryancadby/sites/_apps/cursor_hackathon/license_scanner.py"],
+      "cwd": "/Users/ryancadby/sites/_apps/cursor_hackathon"
+    }
+  }
+}
